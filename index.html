@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#d8e8dc" />
+  <title>DIRT//FLY — Freestyle MX</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main id="game">
+    <div id="scene"></div>
+    <div class="vignette"></div>
+    <header class="topbar">
+      <div class="brand"><span class="brand-mark">D</span><span>DIRT<span class="slash">//</span>FLY</span><small>FREESTYLE MX</small></div>
+      <div class="event"><span class="live-dot"></span><div><small>THE DESERT CIRCUIT</small><strong>FREE RIDE <i>01</i></strong></div></div>
+      <button id="cameraBtn" class="camera-btn" aria-label="Switch camera"><span class="camera-icon">◉</span><span class="camera-label">CHASE CAM</span><span class="cam-arrow">↻</span></button>
+    </header>
+    <section class="race-hud">
+      <div class="speed-card"><div class="speed-label">SPEED <span>KM/H</span></div><div class="speed-line"><strong id="speed">000</strong><div class="speed-unit">KM/H</div></div><div class="speed-track"><i id="speedFill"></i></div></div>
+      <div class="air-card" id="airCard"><span class="air-icon">↗</span><div><small>AIR TIME</small><strong id="airTime">0.0 <em>s</em></strong></div></div>
+      <div class="trick-card" id="trickCard"><small>STYLE BONUS</small><strong id="trickScore">+ 0</strong></div>
+    </section>
+    <div class="course-info"><span class="pin">◆</span><span>RED ROCKS</span><i></i><span id="lapInfo">LAP 01 <b>/</b> ∞</span></div>
+    <div class="toast" id="toast">NICE AIR <span>+250</span></div>
+    <div class="controls-hint" id="hint"><span>W A S D</span> RIDE <b>·</b> <span>SPACE</span> GAS <b>·</b> <span>C</span> CAMERA</div>
+    <div class="mobile-controls">
+      <div class="left-controls"><div class="joystick" id="joystick"><div class="joy-ring"><div class="joy-knob" id="joyKnob"><span></span></div></div><div class="joy-label">STEER <i>+ BODY</i></div></div></div>
+      <div class="right-controls"><button id="brakeBtn" class="pedal brake"><span class="pedal-icon">▰</span><strong>BRAKE</strong><small>HOLD</small></button><button id="gasBtn" class="pedal gas"><span class="pedal-icon">↗</span><strong>THROTTLE</strong><small>HOLD</small></button></div>
+    </div>
+    <div class="start-overlay" id="startOverlay">
+      <div class="start-copy"><div class="eyebrow"><span></span> ENGINE READY · 450 CC</div><h1>FIND YOUR<br><em>FLIGHT.</em></h1><p>Throttle hard. Lean into the berms.<br>Stay loose when the ground disappears.</p><button id="startBtn" class="start-btn">START RIDING <span>→</span></button></div>
+      <div class="start-stats"><div><strong>03</strong><small>BIG AIR TABLES</small></div><div><strong>∞</strong><small>OPEN CIRCUIT</small></div><div class="sound-note">HEADPHONES<br>RECOMMENDED <span>♫</span></div></div>
+    </div>
+    <div class="corner-mark">MX / 01 <span>•</span> 2025</div>
+  </main>
+  <script type="module" src="game.js"></script>
+</body>
+</html>
